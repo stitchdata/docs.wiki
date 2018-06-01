@@ -8,6 +8,15 @@ Instructions for using the templates **can be found here**. (soon!)
 
 Each template is grouped into sections to make parameters easier to find. These sections and the parameters they contain are described below.
 
+- [Page and formatting](#page-and-formatting)
+- [Integration details](#integration-details)
+- [Stitch details](#stitch-details)
+   - [Webhook-specific parameters](#webhook-specific-parameters)
+- [Stitch support details](#stitch-supports-for-database-integrations)
+- [Setup requirements](#setup-instructions-requirements)
+- [Content section types](#content-section-types)
+   - [Content sections](#content-sections) 
+
 ***
 
 ### Page and formatting 
